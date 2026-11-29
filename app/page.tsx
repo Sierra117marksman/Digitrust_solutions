@@ -136,8 +136,8 @@ export default function Home() {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Meta Ads Management & 7-Day Trial",
-                description: "Structured Meta advertising campaigns with verified CPL and ₹1,999 7-day trial.",
+                name: "Meta Ads & Complete Growth Plans",
+                description: "Structured Meta advertising campaigns at ₹5,000/mo and complete 8K Growth Plan with SEO, GMB, and Content Creation.",
                 url: `${siteUrl}/services/meta-ads`,
               },
             },
@@ -194,10 +194,10 @@ export default function Home() {
           },
           {
             "@type": "Question",
-            name: "How much does Meta Ads campaign management cost with Digitrust Solutions?",
+            name: "How much does Meta Ads and growth campaign management cost with Digitrust Solutions?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "We offer an introductory 7-day trial for ₹1,999 with full campaign setup, audience research, and ad creatives. If you continue, the ₹1,999 is adjusted against Month 1, and you pay just ₹3,001 balance for the full ₹5,000/month management retainer.",
+              text: "Our monthly retainers start at ₹5,000/month for dedicated Meta Ads management (campaign setup, audience targeting, creative testing, and CPL optimization). We also offer a complete ₹8,000/month Growth Plan that includes Meta Ads, Local SEO, Google My Business (GMB) map ranking, and custom content creation.",
             },
           },
           {

@@ -388,7 +388,7 @@ export function ProofDossierClient() {
                     preload="metadata"
                     onPlay={() => handlePlay("founder-spotlight")}
                     className="proof-founder-video-element"
-                    aria-label="Founder &amp; CEO explaining Meta Ads 7-day trial"
+                    aria-label="Founder &amp; CEO explaining Meta Ads management and campaign optimization"
                   >
                     Your browser does not support HTML5 video playback.
                   </video>
@@ -403,42 +403,42 @@ export function ProofDossierClient() {
                 </div>
                 
                 <h2 className="proof-founder-headline">
-                  &ldquo;Pehle 7 Din Kaam Test Karo, Fir Decide Karo.&rdquo;
+                  &ldquo;Pehle Kaam Aur Results Dekho, Fir Decide Karo.&rdquo;
                 </h2>
                 
                 <p className="proof-founder-lead">
-                  Hear directly from our Founder on why Digitrust Solutions offers a <strong>₹1,999 7-day trial</strong>, how we optimize campaigns for actual customer inquiries, and our transparent <strong>₹5,000/month</strong> management model.
+                  Hear directly from our Founder on how Digitrust Solutions optimizes campaigns for real customer inquiries, our dedicated <strong>₹5,000/month</strong> Meta Ads retainer, and our all-in-one <strong>₹8,000/month Growth Plan</strong> (Ads + SEO + GMB + Content).
                 </p>
 
                 <div className="proof-founder-points-grid">
                   <div className="proof-founder-point">
-                    <span className="point-icon">⚡</span>
+                    <span className="point-icon">🎯</span>
                     <div>
-                      <strong>₹1,999 7-Day Trial:</strong>
-                      <span>Test campaign setup, messaging &amp; targeting with zero lock-in. ₹1,999 is adjusted against Month 1.</span>
+                      <strong>₹5,000 Meta Ads Retainer:</strong>
+                      <span>Dedicated campaign setup, precise audience targeting, creative testing, and daily CPL optimization.</span>
                     </div>
                   </div>
 
                   <div className="proof-founder-point">
-                    <span className="point-icon">🎯</span>
+                    <span className="point-icon">🚀</span>
                     <div>
-                      <strong>Focus on Enquiries &amp; Conversions:</strong>
-                      <span>Ads built to generate real customer calls and messaging leads, not empty vanity clicks.</span>
+                      <strong>₹8,000 Complete Growth Plan:</strong>
+                      <span>Everything in Meta Ads plus Local SEO, Google My Business (GMB) ranking, and custom content creation.</span>
                     </div>
                   </div>
 
                   <div className="proof-founder-point">
                     <span className="point-icon">💼</span>
                     <div>
-                      <strong>₹5,000 Monthly Retainer:</strong>
-                      <span>If satisfied with trial results, pay just ₹3,001 balance to continue for your first full month.</span>
+                      <strong>Focus on Real Inquiries &amp; ROI:</strong>
+                      <span>Campaigns built to generate qualified calls and WhatsApp leads, not empty vanity clicks.</span>
                     </div>
                   </div>
                 </div>
 
                 <div className="proof-founder-cta-group">
                   <a
-                    href={`${waBaseUrl}?text=${encodeURIComponent("Hi Digitrust Solutions, I watched your Founder's video reel on the ₹1,999 Meta Ads 7-day trial. Let's discuss starting for my business.")}`}
+                    href={`${waBaseUrl}?text=${encodeURIComponent("Hi Digitrust Solutions, I watched your Founder's video. Let's discuss campaign management and growth plans for my business.")}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="proof-founder-wa-btn"
@@ -447,7 +447,7 @@ export function ProofDossierClient() {
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                       <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.777.82 2.791.82 3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.586-5.766-5.768-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.764 0-3.421-.462-4.869-1.268l-7.131 1.868 1.898-6.945c-.908-1.516-1.428-3.29-1.428-5.187 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/>
                     </svg>
-                    <span>Talk with Founder on WhatsApp (₹1,999 Trial) →</span>
+                    <span>Talk with Founder on WhatsApp →</span>
                   </a>
 
                   <a href="#campaign-vault" className="proof-founder-jump-link">
@@ -800,93 +800,49 @@ export function ProofDossierClient() {
           </div>
         )}
 
-        {/* Section 3: Transparent Pricing & 7-Day Trial Proposal */}
+        {/* Section 3: Transparent Pricing & Growth Retainers */}
         <div className="proof-section-block proof-pricing-section">
           <div className="proof-section-divider" aria-hidden="true" />
           
           <div className="proof-title-area">
             <h2 className="proof-main-title">Simple, Transparent Pricing</h2>
             <p className="proof-main-desc">
-              Start with a 7-day trial for ₹1,999 to see real campaign performance first. If satisfied, continue with our ₹5,000/month flat retainer.
+              Predictable monthly retainers engineered for measurable business growth. Choose dedicated Meta Ads management or our complete all-in-one Growth Plan with SEO, Google My Business, and Content Creation.
             </p>
             <div className="proof-pricing-founder-callout">
               <span className="callout-icon">🎬</span>
-              <span><strong>Watch Our Founder:</strong> <a href="#founder-briefing">Hear how the ₹1,999 trial &amp; ₹5,000 retainer works in our Founder Reel ↑</a></span>
+              <span><strong>Watch Our Founder:</strong> <a href="#founder-briefing">Hear how our campaign optimization and growth retainers work in our Founder Reel ↑</a></span>
             </div>
           </div>
 
           {/* Pricing Cards Grid */}
           <div className="proof-pricing-plans-grid">
             
-            {/* Plan 1: 7-Day Trial */}
-            <div className="proof-plan-card proof-plan-trial">
-              <div className="proof-plan-badge">START RISK-FREE</div>
-              <div className="proof-plan-header">
-                <span className="proof-plan-tagline">Start With a 7-Day Trial</span>
-                <div className="proof-plan-price-wrap">
-                  <span className="proof-plan-currency">₹</span>
-                  <span className="proof-plan-price">1,999</span>
-                  <span className="proof-plan-period">/ 7 days</span>
-                </div>
-                <p className="proof-plan-sub">Try our service for 7 days</p>
-                <div className="proof-plan-callout">
-                  <span className="callout-icon">✨</span>
-                  <span><strong>₹1,999 is adjusted</strong> against your first month</span>
-                </div>
-              </div>
-
-              <div className="proof-plan-features-list">
-                <h4>What&apos;s Included in Your Trial:</h4>
-                <ul>
-                  <li><span>✓</span> <strong>01 Full Campaign Setup:</strong> Objectives, ad set structure, placements &amp; launch config.</li>
-                  <li><span>✓</span> <strong>02 Targeted Audience Research:</strong> Audience strategy based on customer profile, location &amp; goals.</li>
-                  <li><span>✓</span> <strong>03 Ad Creative &amp; Copy Support:</strong> Messaging guidance designed to communicate your offer clearly.</li>
-                  <li><span>✓</span> <strong>04 Campaign Monitoring:</strong> Performance checks &amp; optimization focused on CPC, CTR &amp; efficiency.</li>
-                  <li><span>✓</span> <strong>05 Lead Generation Focus:</strong> Campaigns designed to attract relevant enquiries &amp; reduce wasted spend.</li>
-                  <li><span>✓</span> <strong>06 Performance Insights:</strong> Clear updates &amp; practical recommendations based on data.</li>
-                </ul>
-              </div>
-
-              <div className="proof-plan-cta">
-                <a
-                  href={`${waBaseUrl}?text=${encodeURIComponent("Hi Digitrust Solutions, I want to start the 7-Day Meta Ads Trial for ₹1,999.")}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="proof-plan-btn proof-plan-btn-trial"
-                >
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.777.82 2.791.82 3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.586-5.766-5.768-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.764 0-3.421-.462-4.869-1.268l-7.131 1.868 1.898-6.945c-.908-1.516-1.428-3.29-1.428-5.187 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/>
-                  </svg>
-                  <span>Start 7-Day Trial on WhatsApp (₹1,999) →</span>
-                </a>
-              </div>
-            </div>
-
-            {/* Plan 2: Monthly Campaign Management */}
+            {/* Plan 1: Monthly Campaign Management */}
             <div className="proof-plan-card proof-plan-monthly">
-              <div className="proof-plan-badge proof-badge-monthly">REGULAR RETAINER</div>
+              <div className="proof-plan-badge proof-badge-monthly">META ADS RETAINER</div>
               <div className="proof-plan-header">
-                <span className="proof-plan-tagline">Monthly Campaign Management</span>
+                <span className="proof-plan-tagline">Meta Ads Campaign Management</span>
                 <div className="proof-plan-price-wrap">
                   <span className="proof-plan-currency">₹</span>
                   <span className="proof-plan-price">5,000</span>
                   <span className="proof-plan-period">/ month</span>
                 </div>
-                <p className="proof-plan-sub">Regular monthly service fee</p>
+                <p className="proof-plan-sub">Dedicated Meta ads management &amp; lead generation</p>
                 <div className="proof-plan-callout proof-callout-monthly">
-                  <span className="callout-icon">💳</span>
-                  <span>Pay just <strong>₹3,001 balance</strong> to continue after trial</span>
+                  <span className="callout-icon">🎯</span>
+                  <span><strong>Zero setup fees:</strong> Direct campaign architecture &amp; lead focus</span>
                 </div>
               </div>
 
               <div className="proof-plan-features-list">
-                <h4>What&apos;s Included in Monthly Management:</h4>
+                <h4>What&apos;s Included in Meta Ads Management:</h4>
                 <ul>
-                  <li><span>✓</span> <strong>Ongoing Campaign Scaling:</strong> Dynamic budget allocation, bidding control &amp; scaling.</li>
-                  <li><span>✓</span> <strong>Continuous Audience Refinement:</strong> Custom audiences, retargeting pools &amp; negative lists.</li>
-                  <li><span>✓</span> <strong>Creative &amp; Copy Variations:</strong> Ongoing testing of hooks, angles, formats &amp; copy refreshes.</li>
-                  <li><span>✓</span> <strong>Lead Quality &amp; Conversion Tracking:</strong> Form optimization, CRM sync &amp; lead validation.</li>
-                  <li><span>✓</span> <strong>Weekly Strategy Updates:</strong> Comprehensive performance analytics &amp; next step roadmaps.</li>
+                  <li><span>✓</span> <strong>Full Campaign Setup:</strong> Objectives, ad set structure, placements &amp; launch config.</li>
+                  <li><span>✓</span> <strong>Targeted Audience Strategy:</strong> Custom audiences, retargeting pools &amp; negative lists.</li>
+                  <li><span>✓</span> <strong>Creative &amp; Copy Variations:</strong> Ongoing testing of hooks, angles, formats &amp; ad copy.</li>
+                  <li><span>✓</span> <strong>Ongoing Scaling:</strong> Dynamic budget allocation, bidding control &amp; scaling.</li>
+                  <li><span>✓</span> <strong>Lead Quality &amp; CPL Optimization:</strong> Focus on real customer inquiries &amp; WhatsApp chats.</li>
                   <li><span>✓</span> <strong>Dedicated WhatsApp Support:</strong> Direct communication with your campaign strategist.</li>
                 </ul>
               </div>
@@ -901,23 +857,67 @@ export function ProofDossierClient() {
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.777.82 2.791.82 3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.586-5.766-5.768-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.764 0-3.421-.462-4.869-1.268l-7.131 1.868 1.898-6.945c-.908-1.516-1.428-3.29-1.428-5.187 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/>
                   </svg>
-                  <span>Book Monthly Management (₹5,000) →</span>
+                  <span>Book Meta Ads Management (₹5,000/mo) →</span>
+                </a>
+              </div>
+            </div>
+
+            {/* Plan 2: Complete 8K Growth Plan */}
+            <div className="proof-plan-card proof-plan-growth proof-plan-highlight">
+              <div className="proof-plan-badge proof-badge-growth">MOST POPULAR • 8K GROWTH PLAN</div>
+              <div className="proof-plan-header">
+                <span className="proof-plan-tagline">Complete 8K Growth Plan</span>
+                <div className="proof-plan-price-wrap">
+                  <span className="proof-plan-currency">₹</span>
+                  <span className="proof-plan-price">8,000</span>
+                  <span className="proof-plan-period">/ month</span>
+                </div>
+                <p className="proof-plan-sub">Meta Ads + SEO + Google My Business + Content Creation</p>
+                <div className="proof-plan-callout proof-callout-growth">
+                  <span className="callout-icon">🚀</span>
+                  <span><strong>Complete multi-channel suite</strong> for total local &amp; digital dominance</span>
+                </div>
+              </div>
+
+              <div className="proof-plan-features-list">
+                <h4>What&apos;s Included in the 8K Growth Plan:</h4>
+                <ul>
+                  <li><span>✓</span> <strong>Everything in Meta Ads:</strong> Complete campaign architecture, scaling &amp; CPL reduction.</li>
+                  <li><span>✓</span> <strong>Google My Business (GMB):</strong> Setup, verification, local map pack ranking &amp; review system.</li>
+                  <li><span>✓</span> <strong>Search Engine Optimization (SEO):</strong> High-intent local keywords, on-page SEO &amp; Google presence.</li>
+                  <li><span>✓</span> <strong>Custom Content Creation:</strong> Branded ad graphics, social media posts, copy &amp; Reels direction.</li>
+                  <li><span>✓</span> <strong>Multi-Channel Lead Tracking:</strong> Unified tracking across WhatsApp inquiries, calls &amp; ad forms.</li>
+                  <li><span>✓</span> <strong>Priority Founder Support:</strong> Direct WhatsApp access &amp; scheduled weekly strategy reviews.</li>
+                </ul>
+              </div>
+
+              <div className="proof-plan-cta">
+                <a
+                  href={`${waBaseUrl}?text=${encodeURIComponent("Hi Digitrust Solutions, I want to get started with the ₹8,000 Complete Growth Plan (Meta Ads + SEO + GMB + Content).")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="proof-plan-btn proof-plan-btn-growth"
+                >
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.777.82 2.791.82 3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.586-5.766-5.768-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.764 0-3.421-.462-4.869-1.268l-7.131 1.868 1.898-6.945c-.908-1.516-1.428-3.29-1.428-5.187 0-5.514 4.486-10 10-10 5.514 0 10 4.486 10 10z"/>
+                  </svg>
+                  <span>Choose 8K Growth Plan (₹8,000/mo) →</span>
                 </a>
               </div>
             </div>
 
           </div>
 
-          {/* 3-Step "How the Trial Works" Timeline */}
+          {/* 3-Step Onboarding Process */}
           <div className="proof-trial-steps-box">
-            <h3 className="proof-trial-steps-title">How the 7-Day Trial Works</h3>
+            <h3 className="proof-trial-steps-title">How We Onboard Your Business</h3>
             <div className="proof-trial-steps-grid">
               
               <div className="proof-trial-step">
                 <div className="proof-step-badge">1</div>
                 <div className="proof-step-body">
-                  <h4>START</h4>
-                  <p>Pay <strong>₹1,999</strong> to begin your 7-day trial and launch onboarding.</p>
+                  <h4>SELECT YOUR PLAN</h4>
+                  <p>Choose the <strong>₹5,000 Meta Ads</strong> retainer or the complete <strong>₹8,000 Growth Plan</strong>.</p>
                 </div>
               </div>
 
@@ -926,8 +926,8 @@ export function ProofDossierClient() {
               <div className="proof-trial-step">
                 <div className="proof-step-badge">2</div>
                 <div className="proof-step-body">
-                  <h4>TEST &amp; REVIEW</h4>
-                  <p>We launch the agreed campaign and review available performance data together.</p>
+                  <h4>AUDIT &amp; LAUNCH</h4>
+                  <p>We review your audience, build high-converting creatives, and launch targeted campaigns.</p>
                 </div>
               </div>
 
@@ -936,8 +936,8 @@ export function ProofDossierClient() {
               <div className="proof-trial-step">
                 <div className="proof-step-badge">3</div>
                 <div className="proof-step-body">
-                  <h4>CONTINUE</h4>
-                  <p>If you continue, ₹1,999 is deducted from ₹5,000. <strong>First-month balance: ₹3,001</strong>.</p>
+                  <h4>OPTIMIZE &amp; SCALE</h4>
+                  <p>Daily performance monitoring, CPL reduction, and multi-channel expansion toward positive ROI.</p>
                 </div>
               </div>
 

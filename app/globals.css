@@ -5870,9 +5870,16 @@ a {
   min-width: 0;
 }
 
-.proof-plan-trial {
+.proof-plan-trial,
+.proof-plan-growth {
   border: 2px solid var(--blue);
-  box-shadow: 0 8px 30px rgba(33, 157, 197, 0.12);
+  box-shadow: 0 8px 30px rgba(33, 157, 197, 0.14);
+  background: linear-gradient(180deg, #ffffff 0%, #f8fcff 100%);
+}
+
+.proof-plan-monthly {
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 18px rgba(11, 31, 51, 0.05);
 }
 
 .proof-plan-card:hover {
@@ -5891,6 +5898,11 @@ a {
   letter-spacing: 0.6px;
   padding: 4px 12px;
   border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(33, 157, 197, 0.35);
+}
+
+.proof-badge-growth {
+  background: linear-gradient(135deg, var(--blue) 0%, var(--blue-dark) 100%);
   box-shadow: 0 4px 12px rgba(33, 157, 197, 0.35);
 }
 
@@ -5964,6 +5976,12 @@ a {
   background: #eff6ff;
   border: 1px solid #bfdbfe;
   color: #1d4ed8;
+}
+
+.proof-callout-growth {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #15803d;
 }
 
 .proof-plan-features-list {
@@ -6052,6 +6070,19 @@ a {
   color: #fff;
   transform: translateY(-2px);
   box-shadow: 0 8px 20px rgba(11, 31, 51, 0.3);
+}
+
+.proof-plan-btn-growth {
+  background: #25D366;
+  color: #0b2212;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);
+}
+
+.proof-plan-btn-growth:hover {
+  background: #20bd5a;
+  color: #0b2212;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.45);
 }
 
 /* 3-Step "How the Trial Works" Box */

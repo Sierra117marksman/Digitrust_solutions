@@ -42,14 +42,14 @@ export const PAYMENT_RECEIPTS: PaymentReceipt[] = [
     date: "06 Nov 2026, 2:02 PM",
     platform: "PhonePe UPI",
     status: "Verified & Cleared",
-    serviceCategory: "7-Day Risk-Free Trial",
+    serviceCategory: "Campaign Setup Advance",
     clientType: "E-Commerce & D2C Brand",
-    milestoneTitle: "7-Day Meta Ads Trial Activation",
+    milestoneTitle: "Meta Ads Campaign Setup & Onboarding",
     chatQuote: "“Done” → “ok sir thankyou, m start krwadeta hu”",
-    dialogueNote: "Client paid the standard ₹1,999 7-day trial fee; campaign launch initiated within 5 minutes.",
+    dialogueNote: "Client paid setup milestone; campaign launch initiated within 5 minutes.",
     imageSrc: "/images/receipts/receipt-5.webp",
-    badge: "⚡ 7-Day Trial Onboarding",
-    whatsappMessage: "Hi Digitrust Solutions, I saw your ₹1,999 7-Day Trial payment receipt with instant campaign launch. I want to start my 7-day trial."
+    badge: "⚡ Campaign Onboarding",
+    whatsappMessage: "Hi Digitrust Solutions, I saw your ₹1,999 verified payment receipt with instant campaign launch. I want to discuss campaign management for my business."
   },
   {
     id: "receipt-2800-scaling",

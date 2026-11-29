@@ -320,9 +320,16 @@ export default async function ServicePage({ params }: ServicePageProps) {
                 </div>
               ))}
             </div>
-            <p className="pricing-note">
-              * Note: Individual marketplace management is ₹3,999/month per platform. Managing across Amazon, Flipkart, and Meesho? Ask about our multi-channel bundled discount and high-volume SKU support.
-            </p>
+            {service.slug === "ecommerce-account-management" && (
+              <p className="pricing-note">
+                * Note: Individual marketplace management is ₹3,999/month per platform. Managing across Amazon, Flipkart, and Meesho? Ask about our multi-channel bundled discount and high-volume SKU support.
+              </p>
+            )}
+            {service.slug === "meta-ads" && (
+              <p className="pricing-note">
+                * Note: Ad spend is paid directly to Meta. Retainer fee covers campaign architecture, audience targeting, ongoing CPL optimization, and dedicated support.
+              </p>
+            )}
           </div>
         </section>
       )}
