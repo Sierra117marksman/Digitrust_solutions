@@ -7,6 +7,11 @@ import { PAYMENT_RECEIPTS, type PaymentReceipt } from "@/content/payment-receipt
 
 type ProofTab = "all" | "payments" | "dashboards" | "videos";
 
+// Feature visibility toggles — keeps sections and assets in codebase without rendering on the live site
+const SHOW_FOUNDER_VIDEO = false;
+const SHOW_VIDEO_WALKTHROUGHS = false;
+const SHOW_PAYMENT_RECEIPTS = false;
+
 type ActiveModalItem =
   | { type: "dashboard"; item: ScreenshotCaseStudy }
   | { type: "payment"; item: PaymentReceipt }
@@ -325,51 +330,61 @@ export function ProofDossierClient() {
         </div>
 
         {/* Interactive Proof Tabs Filter */}
-        <div className="proof-tabs-bar" role="tablist" aria-label="Proof category switcher">
-          <button
-            type="button"
-            role="tab"
-            aria-selected={activeTab === "all"}
-            className={`proof-tab-btn ${activeTab === "all" ? "active" : ""}`}
-            onClick={() => setActiveTab("all")}
-          >
-            <span>✨ All Proof</span>
-            <span className="proof-tab-count">20</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={activeTab === "payments"}
-            className={`proof-tab-btn ${activeTab === "payments" ? "active" : ""}`}
-            onClick={() => setActiveTab("payments")}
-          >
-            <span>💳 Verified Client Payments</span>
-            <span className="proof-tab-count">6</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={activeTab === "dashboards"}
-            className={`proof-tab-btn ${activeTab === "dashboards" ? "active" : ""}`}
-            onClick={() => setActiveTab("dashboards")}
-          >
-            <span>📊 Campaign Dashboards</span>
-            <span className="proof-tab-count">8</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={activeTab === "videos"}
-            className={`proof-tab-btn ${activeTab === "videos" ? "active" : ""}`}
-            onClick={() => setActiveTab("videos")}
-          >
-            <span>🎬 Video Walkthroughs</span>
-            <span className="proof-tab-count">6</span>
-          </button>
-        </div>
+        {(SHOW_VIDEO_WALKTHROUGHS || SHOW_PAYMENT_RECEIPTS) && (
+          <div className="proof-tabs-bar" role="tablist" aria-label="Proof category switcher">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === "all"}
+              className={`proof-tab-btn ${activeTab === "all" ? "active" : ""}`}
+              onClick={() => setActiveTab("all")}
+            >
+              <span>✨ All Proof</span>
+              <span className="proof-tab-count">
+                {SCREENSHOT_CASE_STUDIES.length +
+                  (SHOW_PAYMENT_RECEIPTS ? PAYMENT_RECEIPTS.length : 0) +
+                  (SHOW_VIDEO_WALKTHROUGHS ? CAMPAIGNS.length : 0)}
+              </span>
+            </button>
+            {SHOW_PAYMENT_RECEIPTS && (
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeTab === "payments"}
+                className={`proof-tab-btn ${activeTab === "payments" ? "active" : ""}`}
+                onClick={() => setActiveTab("payments")}
+              >
+                <span>💳 Verified Client Payments</span>
+                <span className="proof-tab-count">{PAYMENT_RECEIPTS.length}</span>
+              </button>
+            )}
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === "dashboards"}
+              className={`proof-tab-btn ${activeTab === "dashboards" ? "active" : ""}`}
+              onClick={() => setActiveTab("dashboards")}
+            >
+              <span>📊 Campaign Dashboards</span>
+              <span className="proof-tab-count">{SCREENSHOT_CASE_STUDIES.length}</span>
+            </button>
+            {SHOW_VIDEO_WALKTHROUGHS && (
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeTab === "videos"}
+                className={`proof-tab-btn ${activeTab === "videos" ? "active" : ""}`}
+                onClick={() => setActiveTab("videos")}
+              >
+                <span>🎬 Video Walkthroughs</span>
+                <span className="proof-tab-count">{CAMPAIGNS.length}</span>
+              </button>
+            )}
+          </div>
+        )}
 
         {/* Special Spotlight: Founder's Message */}
-        {(activeTab === "all" || activeTab === "videos") && (
+        {SHOW_FOUNDER_VIDEO && (activeTab === "all" || activeTab === "videos") && (
           <section id="founder-briefing" className="proof-founder-spotlight" aria-label="Founder Spotlight Briefing">
             <div className="proof-founder-spotlight-inner">
               
@@ -462,7 +477,7 @@ export function ProofDossierClient() {
         )}
 
         {/* Section 0: Verified Client Payments */}
-        {(activeTab === "all" || activeTab === "payments") && (
+        {SHOW_PAYMENT_RECEIPTS && (activeTab === "all" || activeTab === "payments") && (
           <section id="verified-payments" className="proof-section-block" aria-label="Verified Client Payment Receipts">
             {activeTab === "all" && <div className="proof-section-divider" aria-hidden="true" />}
             
@@ -583,7 +598,7 @@ export function ProofDossierClient() {
         )}
 
         {/* Section 1: Video Results Vault */}
-        {(activeTab === "all" || activeTab === "videos") && (
+        {SHOW_VIDEO_WALKTHROUGHS && (activeTab === "all" || activeTab === "videos") && (
           <div id="campaign-vault" className="proof-section-block">
             <div className="proof-title-area">
               <h1 className="proof-main-title">Meta Ads Manager Video Walkthroughs</h1>
@@ -691,10 +706,16 @@ export function ProofDossierClient() {
         {/* Section 2: Verified Screenshots & Unit Economics */}
         {(activeTab === "all" || activeTab === "dashboards") && (
           <div className="proof-section-block proof-screenshots-section">
-            <div className="proof-section-divider" aria-hidden="true" />
+            {(SHOW_FOUNDER_VIDEO || SHOW_VIDEO_WALKTHROUGHS || SHOW_PAYMENT_RECEIPTS) && (
+              <div className="proof-section-divider" aria-hidden="true" />
+            )}
             
             <div className="proof-title-area">
-              <h2 className="proof-main-title">Campaign Dashboards Across 8 Industries</h2>
+              {SHOW_VIDEO_WALKTHROUGHS ? (
+                <h2 className="proof-main-title">Campaign Dashboards Across 8 Industries</h2>
+              ) : (
+                <h1 className="proof-main-title">Campaign Dashboards Across 8 Industries</h1>
+              )}
               <p className="proof-main-desc">
                 Verified performance numbers from active accounts — lead volume, cost per lead (CPL), and confirmed customer conversions.
               </p>
@@ -809,10 +830,12 @@ export function ProofDossierClient() {
             <p className="proof-main-desc">
               Predictable monthly retainers engineered for measurable business growth. Choose dedicated Meta Ads management or our complete all-in-one Growth Plan with SEO, Google My Business, and Content Creation.
             </p>
-            <div className="proof-pricing-founder-callout">
-              <span className="callout-icon">🎬</span>
-              <span><strong>Watch Our Founder:</strong> <a href="#founder-briefing">Hear how our campaign optimization and growth retainers work in our Founder Reel ↑</a></span>
-            </div>
+            {SHOW_FOUNDER_VIDEO && (
+              <div className="proof-pricing-founder-callout">
+                <span className="callout-icon">🎬</span>
+                <span><strong>Watch Our Founder:</strong> <a href="#founder-briefing">Hear how our campaign optimization and growth retainers work in our Founder Reel ↑</a></span>
+              </div>
+            )}
           </div>
 
           {/* Pricing Cards Grid */}
